@@ -1,0 +1,61 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "TxFfRdEn",
+					"strict" : false
+				},
+				{
+					"name" : "SerDataOut",
+					"strict" : false
+				},
+				{
+					"name" : "RstB",
+					"strict" : false
+				},
+				{
+					"name" : "Clk",
+					"strict" : false
+				},
+				{
+					"name" : "TxFfEmpty",
+					"strict" : false
+				},
+				{
+					"name" : "TxFfRdData[0]",
+					"strict" : false
+				},
+				{
+					"name" : "TxFfRdData[1]",
+					"strict" : false
+				},
+				{
+					"name" : "TxFfRdData[2]",
+					"strict" : false
+				},
+				{
+					"name" : "TxFfRdData[3]",
+					"strict" : false
+				},
+				{
+					"name" : "TxFfRdData[4]",
+					"strict" : false
+				},
+				{
+					"name" : "TxFfRdData[5]",
+					"strict" : false
+				},
+				{
+					"name" : "TxFfRdData[6]",
+					"strict" : false
+				},
+				{
+					"name" : "TxFfRdData[7]",
+					"strict" : false
+				}
+			]
+		}
+	]
+}
